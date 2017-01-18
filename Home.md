@@ -9,7 +9,7 @@
 * [A discussion](https://news.ycombinator.com/item?id=4928389)
 
 # Art
-* [Colour theory](https://blog.hubspot.com/marketing/color-theory-design)
+* [Really good quick guide to colour theory](https://blog.hubspot.com/marketing/color-theory-design)
 
 # Games
 **Architecture**
