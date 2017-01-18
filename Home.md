@@ -8,6 +8,9 @@
 * [Nanoc](http://nanoc.ws/)
 * [A discussion](https://news.ycombinator.com/item?id=4928389)
 
+# Art
+* [Colour theory](https://blog.hubspot.com/marketing/color-theory-design)
+
 # Games
 **Architecture**
 * [Soviet architecture](https://uk.pinterest.com/berg0335/soviet-buildings-never-built/)
