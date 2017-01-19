@@ -18,3 +18,7 @@
 
 **Pixel art**
 * [Isometric pixel art](https://uk.pinterest.com/kurakurakayu/isometric/)
+
+# General
+* [Dply](https://dply.co/) - create a cloud server FREE for 2 hours
+* [Elixir](http://elixir-lang.org/) an erlang based programming language
