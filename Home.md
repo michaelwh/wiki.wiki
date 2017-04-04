@@ -6,6 +6,7 @@
 # Static site generators
 * [Middleman](https://middlemanapp.com/)
 * [Nanoc](http://nanoc.ws/)
+* [Pelican](https://blog.getpelican.com/)
 * [A discussion](https://news.ycombinator.com/item?id=4928389)
 
 # Art
